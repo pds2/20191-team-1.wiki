@@ -5,7 +5,7 @@ Os requisito estão agrupados por perfil-alvo de jogadores e estão listado em o
 
 Gostam de jogos que não necessitem de engajamento profundo ou prolongado
 
-   Eu, como jogador casual, quero 
+    Eu, como jogador casual, quero 
 1. Que o jogo não tome muito do meu tempo
 2. Que os comandos sejam intuitivos ou muito fáceis de serem acessados
 3. Que a lógica de punição e recompensa seja muito imediata e fácil de ser identificada
@@ -19,7 +19,7 @@ Gostam de jogos que não necessitem de engajamento profundo ou prolongado
 
 Serão atraídos pela narrativa temática e pela proximidade com lançamento do filme Ultimato. Não se configuram como fãs.
 
-   Eu, como interessado pela Marvel, quero 
+    Eu, como interessado pela Marvel, quero 
 8. Poder jogar como um herói principal e me sentir heróico fazendo isso
 9. Poder jogar como Thanos e causar destruição
 10. Encontrar referências claras aos personagens e eventos dos filmes
