@@ -3,6 +3,7 @@ Os requisito estão agrupados por perfil-alvo de jogadores e estão listado em o
 
 **Perfil 1: Jogadores casuais**
 Gostam de jogos que não necessitem de engajamento profundo ou prolongado
+
    Eu, como jogador casual, quero 
 * Que o jogo não tome muito do meu tempo
 * Que os comandos sejam intuitivos ou muito fáceis de serem acessados
