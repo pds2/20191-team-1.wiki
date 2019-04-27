@@ -39,7 +39,7 @@ A interação por linha de comando, apesar de um impeditivo para alguns jogadore
     , porque valorizo aspectos técnicos
 
 
-##2. Release v1
+## 2. Release v1
 
 id | User Story | Critério de aceitação | Como será medido
 ---|------------|-----------------------|-----------------
