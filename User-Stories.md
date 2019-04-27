@@ -13,7 +13,7 @@ Gostam de jogos que não necessitem de engajamento profundo ou prolongado
 5. Que eu possa facilmente reiniciar o jogo se eu achar que estou indo mal
 6.  Que seja fácil identificar as informações necessárias para gerenciar minhas ações
 7. Que eu possa escolher os heróis que comporão o meu time
-   , uma vez que não quero gastar muita energia para me entreter
+    , uma vez que não quero gastar muita energia para me entreter
 
 
 **Perfil 2: Interessados pelo universo Marvel**
@@ -25,7 +25,7 @@ Serão atraídos pela narrativa temática e pela proximidade com lançamento do 
 9. Poder jogar como Thanos e causar destruição
 10. Encontrar referências claras aos personagens e eventos dos filmes
 11. Encontrar easter eggs como os que existem nos filmes
-    , porque valorizo a experiência de entretenimento heróico da Marvel
+     , porque valorizo a experiência de entretenimento heróico da Marvel
 
 
 **Perfil 3: Pessoas que gostam de linha de comando**
@@ -36,7 +36,7 @@ A interação por linha de comando, apesar de um impeditivo para alguns jogadore
 12. Ver que os recursos de linha de comando foram bem aproveitados
 13. Achar easter eggs de programação
 14. Ver referências ao mundo da programação
-    , porque valorizo aspectos técnicos
+     , porque valorizo aspectos técnicos
 
 
 ## 2. Release v1
