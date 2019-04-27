@@ -2,6 +2,7 @@
 Os requisito estão agrupados por perfil-alvo de jogadores e estão listado em ordem de prioridade de atendimento.
 
 **Perfil 1: Jogadores casuais**
+
 Gostam de jogos que não necessitem de engajamento profundo ou prolongado
 
    Eu, como jogador casual, quero 
