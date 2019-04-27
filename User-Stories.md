@@ -8,7 +8,7 @@ Gostam de jogos que não necessitem de engajamento profundo ou prolongado
     Eu, como jogador casual, quero 
 1. Que o jogo não tome muito do meu tempo
 2. Que os comandos sejam intuitivos ou muito fáceis de serem acessados
-3. Que a lógica de punição e recompensa seja muito imediata e fácil de ser identificada
+3. Que a lógica de punição e recompensa seja imediata e fácil de ser identificada
 4. Que eu possa informar minhas decisões ao jogo com pouco esforço
 5. Que eu possa facilmente reiniciar o jogo se eu achar que estou indo mal
 6.  Que seja fácil identificar as informações necessárias para gerenciar minhas ações
