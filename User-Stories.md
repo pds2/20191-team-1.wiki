@@ -46,7 +46,7 @@ id | User Story | Critério de aceitação | Como será medido
 1 | Que o jogo não tome muito do meu tempo | A média de duração de uma partida não deve ultrapassar 5 minutos | medição de partidas teste
 2 | Que os comandos sejam intuitivos ou muito fáceis de serem acessados | Os atalhos para cada comando devem ser toques simples no teclado | percepção do playtester
 . | . | O atalho para cada comando deve estar sempre visível ao jogador sempre que uma ação for necessária | verificação da implementação e percepção do playtester
-3 | Que a lógica de punição e recompensa seja muito imediata e fácil de ser identificada | A lógica de ganho e perda da partida deve estar clara desde o início | percepção do playtester quanto à clareza
+3 | Que a lógica de punição e recompensa seja imediata e fácil de ser identificada | A lógica de ganho e perda da partida deve estar clara desde o início | percepção do playtester quanto à clareza
 . | . | As instruções devem ser apresentadas de forma clara no início da partida | percepção do playtester quanto à clareza
 4 | Que eu possa informar minhas decisões ao jogo com pouco esforço | A lógica de recebimento dos inputs deve simples e direta | percepção do playtester
 6 | Que seja fácil identificar as informações necessárias para gerenciar minhas ações | Informações cruciais para tomada de decisão devem estar sempre visíveis ao jogador | verificação da implementação e percepção do playtester
