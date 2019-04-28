@@ -11,9 +11,10 @@ Gostam de jogos que não necessitem de engajamento profundo ou prolongado
 3. Que a lógica de punição e recompensa seja imediata e fácil de ser identificada
 4. Que eu possa informar minhas decisões ao jogo com pouco esforço
 5. Que eu possa facilmente reiniciar o jogo se eu achar que estou indo mal
-6.  Que seja fácil identificar as informações necessárias para gerenciar minhas ações
+6. Que seja fácil identificar as informações necessárias para gerenciar minhas ações
 7. Que eu possa escolher os heróis que comporão o meu time
     , uma vez que não quero gastar muita energia para me entreter
+8. Que eu possa ver quantas "vidas" ainda me restam
 
 
 **Perfil 2: Interessados pelo universo Marvel**
@@ -21,10 +22,10 @@ Gostam de jogos que não necessitem de engajamento profundo ou prolongado
 Serão atraídos pela narrativa temática e pela proximidade com lançamento do filme Ultimato. Não se configuram como fãs.
 
     Eu, como interessado pela Marvel, quero 
-8. Poder jogar como um herói principal e me sentir heróico fazendo isso
-9. Poder jogar como Thanos e causar destruição
-10. Encontrar referências claras aos personagens e eventos dos filmes
-11. Encontrar easter eggs como os que existem nos filmes
+9. Poder jogar como um herói principal e me sentir heróico fazendo isso
+10. Poder jogar como Thanos e causar destruição
+11. Encontrar referências claras aos personagens e eventos dos filmes
+12. Encontrar easter eggs como os que existem nos filmes
      , porque valorizo a experiência de entretenimento heróico da Marvel
 
 
@@ -33,9 +34,9 @@ Serão atraídos pela narrativa temática e pela proximidade com lançamento do 
 A interação por linha de comando, apesar de um impeditivo para alguns jogadores, representa uma atração à parte para outros.
 
     Eu, como pessoa que gosta de linha de comando, quero 
-12. Ver que os recursos de linha de comando foram bem aproveitados
-13. Achar easter eggs de programação
-14. Ver referências ao mundo da programação
+13. Ver que os recursos de linha de comando foram bem aproveitados
+14. Achar easter eggs de programação
+15. Ver referências ao mundo da programação
      , porque valorizo aspectos técnicos
 
 
