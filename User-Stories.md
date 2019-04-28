@@ -15,6 +15,7 @@ Gostam de jogos que não necessitem de engajamento profundo ou prolongado
 7. Que eu possa escolher os heróis que comporão o meu time
     , uma vez que não quero gastar muita energia para me entreter
 8. Que eu possa ver quantas "vidas" ainda me restam
+9. Que eu possa ver meus records no jogo
 
 
 **Perfil 2: Interessados pelo universo Marvel**
@@ -22,10 +23,10 @@ Gostam de jogos que não necessitem de engajamento profundo ou prolongado
 Serão atraídos pela narrativa temática e pela proximidade com lançamento do filme Ultimato. Não se configuram como fãs.
 
     Eu, como interessado pela Marvel, quero 
-9. Poder jogar como um herói principal e me sentir heróico fazendo isso
-10. Poder jogar como Thanos e causar destruição
-11. Encontrar referências claras aos personagens e eventos dos filmes
-12. Encontrar easter eggs como os que existem nos filmes
+10. Poder jogar como um herói principal e me sentir heróico fazendo isso
+11. Poder jogar como Thanos e causar destruição
+12. Encontrar referências claras aos personagens e eventos dos filmes
+13. Encontrar easter eggs como os que existem nos filmes
      , porque valorizo a experiência de entretenimento heróico da Marvel
 
 
@@ -34,9 +35,9 @@ Serão atraídos pela narrativa temática e pela proximidade com lançamento do 
 A interação por linha de comando, apesar de um impeditivo para alguns jogadores, representa uma atração à parte para outros.
 
     Eu, como pessoa que gosta de linha de comando, quero 
-13. Ver que os recursos de linha de comando foram bem aproveitados
-14. Achar easter eggs de programação
-15. Ver referências ao mundo da programação
+14. Ver que os recursos de linha de comando foram bem aproveitados
+15. Achar easter eggs de programação
+16. Ver referências ao mundo da programação
      , porque valorizo aspectos técnicos
 
 
