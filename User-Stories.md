@@ -16,17 +16,18 @@ Gostam de jogos que não necessitem de engajamento profundo ou prolongado
     , uma vez que não quero gastar muita energia para me entreter
 8. Que eu possa ver quantas "vidas" ainda me restam
 9. Que eu possa ver meus records no jogo
-
+10. Interface gráfica 
+11. Níveis de dificuldade
 
 **Perfil 2: Interessados pelo universo Marvel**
 
 Serão atraídos pela narrativa temática e pela proximidade com lançamento do filme Ultimato. Não se configuram como fãs.
 
     Eu, como interessado pela Marvel, quero 
-10. Poder jogar como um herói principal e me sentir heróico fazendo isso
-11. Poder jogar como Thanos e causar destruição
-12. Encontrar referências claras aos personagens e eventos dos filmes
-13. Encontrar easter eggs como os que existem nos filmes
+12. Poder jogar como um herói principal e me sentir heróico fazendo isso
+13. Poder jogar como Thanos e causar destruição
+14. Encontrar referências claras aos personagens e eventos dos filmes
+15. Encontrar easter eggs como os que existem nos filmes
      , porque valorizo a experiência de entretenimento heróico da Marvel
 
 
@@ -35,9 +36,9 @@ Serão atraídos pela narrativa temática e pela proximidade com lançamento do 
 A interação por linha de comando, apesar de um impeditivo para alguns jogadores, representa uma atração à parte para outros.
 
     Eu, como pessoa que gosta de linha de comando, quero 
-14. Ver que os recursos de linha de comando foram bem aproveitados
-15. Achar easter eggs de programação
-16. Ver referências ao mundo da programação
+15. Ver que os recursos de linha de comando foram bem aproveitados
+16. Achar easter eggs de programação
+17. Ver referências ao mundo da programação
      , porque valorizo aspectos técnicos
 
 
