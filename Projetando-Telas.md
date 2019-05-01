@@ -88,7 +88,7 @@ Can you handle the battle?
 ## 
 ### Tela Cenário
 * **Quando Acontece:**   Quando o jogador seleciona este personagem na [tela select characters](#tela-select-characters).
-* **Funcionalidade:**  Exibir o contexto onde ocorrerá a batalha com o thanos, de acordo com a tabela. E dar andamento aos turnos de luta.
+* **Funcionalidade:**  Exibir o contexto onde ocorrerá a batalha com o thanos, de acordo com a [tabela senarios](#tabela-cenários). E dar andamento aos turnos de luta.
 * **Texto que será exibido:** <h6>
       Descrição do cenário aleatório no qual foi selecionado para batalha de acordo com a tabela.
 * **Açoes possiveis:** 
@@ -97,7 +97,7 @@ Can you handle the battle?
       * Atacar / Usar um item da bag / Passar a pedra
       * Se for ataque, rodar o dado
   * Se for Turno do Thanos:
-       * E exibido a ação de thanos e os prejuízos que a ação dele trouxe para o set de heróis. 
+       * E exibido a ação de thanos e os prejuízos que a ação dele trouxe para o set de heróis. Todas as ações possiveis do Thanos estão mapeadas na [Tabela thanos](#tabela-thanos)
 
 ## 
 ### Tela  Game Over
@@ -133,5 +133,17 @@ id | Nome do Personagem |  Descrição | Atributos
 8 | Homem-Aranha | - | -
 9 | Hulk | - | -
 10 | Gavião Arqueiro | - | -
+
+### Tabela Cenários
+id | Local|  Descrição
+---|------------|-----------------------
+1 | Asgard|  Bem vindo a Asgard, o reino dos deuses, Thanos está a caminho de godheim, quando seu set de heróis o interditou, que comece a batalha.
+2 | Torre Stark | - |
+
+### Tabela Thanos
+id | Prejuízo causado|  Descrição
+---|------------|-----------------------
+1 | Menos 2 de vida ao heroi com mais vida | Thanos se aproxima do set de Herois, o heroi com mais vida se põe diante dos outros e é arremessado pelo thanos recebendo um dano de poder 2.
+
 
 
