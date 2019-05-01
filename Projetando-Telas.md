@@ -39,7 +39,87 @@ Can you handle the battle?
 * **Açoes possiveis:** 
   * Digitar 0 e retornar para a [tela Inicial](#tela-inicial).
   * Digitar o número em frente ao nome do personagem para ir para a tela de descrição deste. 
+## 
+### Tela   Descrição personagem Y
+* **Quando Acontece:**   Quando o jogador seleciona este personagem na [tela characters](#tela--characters).
+* **Funcionalidade:**  Descreve quem é este personagem, qual seu ataque, sua vida, cenários favoráveis e cenários desfavoráveis.
+* **Texto que será exibido:** <h6>
+      Personagens Y
+    * Historia: Pouco se sabe sobre ele, dizem que ele é sempre substituído  quando outro personagem aparece.
+    * Vida: 120HP
+    * Ataque: 20
+    * Cenário favorável: Locais a céu aberto.
+    * Cenário desfavorável: Debaixo d’agua
+* **Açoes possiveis:** 
+  * Digitar 0 e retornar para a [tela Inicial](#tela-inicial). 
+  * Digitar 1 e retornar para a [tela characters](#tela--characters).
+* Todas as descriçoes se encontra na seguinte Tabela.
 
+## 
+### Tela  Start Game
+* **Quando Acontece:** Quando o jogador seleciona 3 na [tela Inicial](#tela-inicial).
+* **Funcionalidade:** Inicia um setup inicial do jogo
+* **Texto que será exibido:** <h6>
+      Dificuldade
+    * 1 - Fácil - quero apenas aproveitar a história.
+    * 2 - Médio - quero alguns desafios ao longo da minha jornada
+    * 3 - Difícil - quero ser posto a prova
+* **Açoes possiveis:** 
+  * Selecionar a dificuldade de acordo com o número, independente da opção selecionada vai para tela selecionar characters.
+
+## 
+### Tela Select Characters
+* **Quando Acontece:** Logo após a seleção de dificuldade.
+* **Funcionalidade:** Selecionar os 5 personagens que irão acompanha-lo na jornada. Segue o seguinte fluxo escolhe-se o personagem X, vai para a proxima tela onde escolhe-se o personagem X+1, quando X for 5, o jogo começa
+* **Texto que será exibido:** <h6>
+       Escolha o seu Xº heroi:
+    * 1 Capitã Marvel
+    * 2 Capitão América
+    * 3 Homem de Ferro
+    * 4 Thor
+    * 5 Pantera Negra
+    * 6 Viúva Negra
+    * 7 Doutor Estranho
+    * 8 Homem-Aranha
+    * 9 Hulk
+    * 10 Gavião Arqueiro
+* **Açoes possiveis:** 
+  * Digitar 0 - Volta a escolha anterior se ja tiver escolhido algum personagem anteriormente. 
+ 
+## 
+### Tela Cenário
+* **Quando Acontece:**   Quando o jogador seleciona este personagem na [tela select characters](#tela-select-characters).
+* **Funcionalidade:**  Exibir o contexto onde ocorrerá a batalha com o thanos, de acordo com a tabela. E dar andamento aos turnos de luta.
+* **Texto que será exibido:** <h6>
+      Descrição do cenário aleatório no qual foi selecionado para batalha de acordo com a tabela.
+* **Açoes possiveis:** 
+  * Se for Turno do jogador:
+      * Selecionar um personagem
+      * Atacar / Usar um item da bag / Passar a pedra
+      * Se for ataque, rodar o dado
+  * Se for Turno do Thanos:
+       * E exibido a ação de thanos e os prejuízos que a ação dele trouxe para o set de heróis. 
+
+## 
+### Tela  Game Over
+* **Quando Acontece:** Personagem com a pedra morreu :(
+* **Funcionalidade:**  Encerrar o game informando a derrota do jogador. 
+* **Texto que será exibido:** <h6>
+      GAME OVER, thanos consegue a pedra, metade do universo desaparece..
+* **Açoes possiveis:** 
+  * Digitar 0 e retornar para a [tela Inicial](#tela-inicial). 
+  * Digitar 1 para sair do jogo.
+
+
+## 
+### Tela  Vitoria
+* **Quando Acontece:** Thanos morre, seu hp chega a zero.
+* **Funcionalidade:**  Encerrar o game informando a vitoria do jogador. 
+* **Texto que será exibido:** <h6>
+      Parabenas!!! Você salvou a humanidade.
+* **Ações possíveis:** 
+  * Digitar 0 e retornar para a [tela Inicial](#tela-inicial). 
+  * Digitar 1 para sair do jogo
 
 
 
