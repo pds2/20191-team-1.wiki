@@ -121,8 +121,26 @@ Can you handle the battle?
   * Digitar 0 e retornar para a [tela Inicial](#tela-inicial). 
   * Digitar 1 para sair do jogo
 
+### Tabela Caracters
+id | Nome do Personagem |  Descrição | Atributos
+---|------------|-----------------------|-----------------
+1 | Capitão América | - | -
+1 | Capitão América | - | -
+1 | Capitão América | - | -
+1 | Capitão América | - | -
+1 | Capitão América | - | -
+1 | Capitão América | - | -
+1 | Capitão América | - | -
+1 | Capitão América | - | -
 
 
-
-
-
+1 Capitã Marvel
+    * 2 Capitão América
+    * 3 Homem de Ferro
+    * 4 Thor
+    * 5 Pantera Negra
+    * 6 Viúva Negra
+    * 7 Doutor Estranho
+    * 8 Homem-Aranha
+    * 9 Hulk
+    * 10 Gavião Arqueiro
