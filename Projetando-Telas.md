@@ -42,7 +42,7 @@ Can you handle the battle?
 ## 
 ### Tela   Descrição personagem Y
 * **Quando Acontece:**   Quando o jogador seleciona este personagem na [tela characters](#tela--characters).
-* **Funcionalidade:**  Descreve quem é este personagem, qual seu ataque, sua vida, cenários favoráveis e cenários desfavoráveis.
+* **Funcionalidade:**  Descreve quem é este personagem, qual seu ataque, sua vida, cenários favoráveis e cenários desfavoráveis. De acordo com os dados da [tabela personagem](#tabela-personagens)
 * **Texto que será exibido:** <h6>
       Personagens Y
     * Historia: Pouco se sabe sobre ele, dizem que ele é sempre substituído  quando outro personagem aparece.
@@ -53,7 +53,6 @@ Can you handle the battle?
 * **Açoes possiveis:** 
   * Digitar 0 e retornar para a [tela Inicial](#tela-inicial). 
   * Digitar 1 e retornar para a [tela characters](#tela--characters).
-* Todas as descriçoes se encontra na seguinte Tabela.
 
 ## 
 ### Tela  Start Game
