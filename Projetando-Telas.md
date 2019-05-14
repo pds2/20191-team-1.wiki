@@ -35,7 +35,7 @@ Can you handle the battle?
     * 7 Doutor Estranho
     * 8 Homem-Aranha
     * 9 Hulk
-    * 10 Gavião Arqueiro
+    * 10 Visão
 * **Açoes possiveis:** 
   * Digitar 0 e retornar para a [tela Inicial](#tela-inicial).
   * Digitar o número em frente ao nome do personagem para ir para a tela de descrição deste. 
